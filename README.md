@@ -55,6 +55,13 @@ Estudante de **Desenvolvimento Full Stack** no **DevClub**, focado em construir 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
+<img 
+    width="35px" 
+    height="35px" 
+    alt="image" 
+    src="https://github.com/user-attachments/assets/194388b6-38ec-4ad8-9d07-572e9261e93c" 
+/>
+
 
 <br>
 <br>
