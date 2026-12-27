@@ -66,3 +66,12 @@ Estudante de **Desenvolvimento Full Stack** no **DevClub**, focado em construir 
 <br>
 <br>
 
+### Estatísticas
+
+<div>
+    
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=josepaulodev10&custom_title=Minhas%20Estat%C3%ADsticas%20Do%20GitHub&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=anuraghazra&custom_title=Minhas%20Estat%C3%ADsticas%20Do%20GitHub&show_icons=true&include_all_commits=true&theme=dark_github)  &nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=josepaulodev10&layout=compact&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=dark_github)
+
+</div>
+    
+
