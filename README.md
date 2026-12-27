@@ -62,11 +62,12 @@ Estudante de **Desenvolvimento Full Stack** no **DevClub**, focado em construir 
     src="https://github.com/user-attachments/assets/194388b6-38ec-4ad8-9d07-572e9261e93c" 
 />
 
+---
+
+
+### 📊 Estatísticas
 
 <br>
-<br>
-
-### Estatísticas
 
 <div>
     
